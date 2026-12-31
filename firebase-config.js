@@ -1,8 +1,9 @@
-// Firebaseの画面に出る「const firebaseConfig = { ... };」を、下の部分と丸ごと置き換えてください。
-// このファイルは、次の更新ではアップロードし直さなくて大丈夫です。
+// このサイト専用の設定。次の更新では、このファイルはアップロードし直さない。
 const firebaseConfig = {
-  apiKey: "ここに貼る",
-  authDomain: "ここに貼る",
-  projectId: "ここに貼る",
-  appId: "ここに貼る"
+  apiKey: "AIzaSyDEfAMOP0hfsXZNa0kSIBmjhYII-_r74AU",
+  authDomain: "mainichi-shimeru.firebaseapp.com",
+  projectId: "mainichi-shimeru",
+  storageBucket: "mainichi-shimeru.firebasestorage.app",
+  messagingSenderId: "909272615681",
+  appId: "1:909272615681:web:69ef50e97a9a7a5c332900"
 };
